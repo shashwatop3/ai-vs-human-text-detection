@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & model artifacts (regenerate via notebooks; too large for git)
+*.csv
+*.parquet
+*.pkl
+*.pt
+*.pth
+*.bin
+data/
+embeddings/
+checkpoints/
+models/
+
+# OS
+.DS_Store
+
+# Env
+.env
